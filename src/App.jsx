@@ -11,7 +11,9 @@ function App() {
   return (
     <div className="app">
       <Header page={page} onNavigate={setPage} />
-      {page === 'home' ? <HomePage /> : <StubPage page={page} />}
+      <main>
+        {page === 'home' ? <HomePage /> : <StubPage page={page} />}
+      </main>
     </div>
   )
 }

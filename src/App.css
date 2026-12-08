@@ -48,7 +48,7 @@ button {
 }
 
 .nav button {
-  color: #666;
+  color: #444;
   font-size: 13px;
 }
 
@@ -86,7 +86,7 @@ button {
 }
 
 .desc {
-  color: #666;
+  color: #444;
   font-size: 15px;
   line-height: 1.5;
   max-width: 380px;
@@ -134,7 +134,7 @@ button {
 
 .tag {
   background: #eceae2;
-  color: #555;
+  color: #333;
   font-size: 12px;
   padding: 8px 16px;
   border-radius: 8px;
@@ -156,7 +156,7 @@ button {
 }
 
 .card span {
-  color: #999;
+  color: #666;
   font-weight: 400;
   margin-right: 8px;
   font-size: 13px;
@@ -175,7 +175,7 @@ button {
 }
 
 .stub p {
-  color: #666;
+  color: #444;
 }
 
 @media (max-width: 800px) {
